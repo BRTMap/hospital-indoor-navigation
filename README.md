@@ -56,6 +56,7 @@ npm run dev
 | 选择示例 | 适合解决的问题 |
 | --- | --- |
 | [会展地图与展位查找](https://github.com/BRTMap/exhibition-indoor-map) | 对比手机端展位搜索与导引屏展厅目录 |
+| [商场导航与品牌导购](https://github.com/BRTMap/mall-indoor-map) | 对比科室目录与品牌列表，了解如何按楼层找店并导航到店 |
 
 ## 商务联系方式
 

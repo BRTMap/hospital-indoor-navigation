@@ -56,6 +56,7 @@ Run `npm run build` in the app directory to generate `dist/` and `npm run previe
 | Example | What you can learn |
 | --- | --- |
 | [Exhibition wayfinding](https://github.com/BRTMap/exhibition-indoor-map) | Compare mobile booth search with the kiosk hall directory |
+| [Shopping mall navigation and store directory](https://github.com/BRTMap/mall-indoor-map) | Compare the department and store directories to see how floor filters lead shoppers to a store |
 
 ## Business enquiries
 
