@@ -6,7 +6,7 @@
 
 **从门诊大厅到诊室，该去几楼、怎么走？** 这个 Vue 3 医院导航示例让患者在手机上按科室类别和楼层查找就诊地点，再从科室列表进入院内地图，规划到诊区的步行路线。
 
-[重庆智石网络科技有限公司](https://brtbeacon.cn/next/about)提供室内地图、定位与导航服务。相关产品见[智石医院导诊方案](https://brtbeacon.cn/next/solution/sanitariumCases)。
+[智石科技](https://brtbeacon.cn/next/about)提供室内地图、定位与导航服务。相关产品见[智石医院导诊方案](https://brtbeacon.cn/next/solution/sanitariumCases)。
 
 ## 医院室内定位怎样帮助患者找到诊区？
 
