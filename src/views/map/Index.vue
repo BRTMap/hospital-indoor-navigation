@@ -1,5 +1,5 @@
 <template>
-  <div :class="['map-page', { 'ar-navigating': arNavigating }]">
+  <div class="map-page">
     <div ref="mapRef" class="map-container"></div>
     <PageError v-if="poiError">{{ poiError }}</PageError>
     <p v-if="syncLoading" class="map-sync-status" role="status">
@@ -79,7 +79,6 @@ const searchRef = ref(null);
 const locateButtonRef = ref(null);
 const routePlanningVisible = ref(false);
 const navigating = ref(false);
-const arNavigating = ref(false);
 const navigationEnded = ref(false);
 const searching = ref(false);
 const syncLoading = ref(false);
@@ -118,21 +117,18 @@ const hideRoutePlanning = () => {
   routePlanningVisible.value = false;
   showSearch();
 };
-const showNavi = (event) => {
+const showNavi = () => {
   navigating.value = true;
-  arNavigating.value = event?.detail?.type === "ar";
   searchRef.value?.bodyHide();
   nextTick(() => mapReady((map) => map?.resize?.()));
 };
 const hideNavi = () => {
   navigating.value = false;
-  arNavigating.value = false;
   nextTick(() => mapReady((map) => map?.resize?.()));
 };
 const resetAfterNavigation = () => {
   routePlanningVisible.value = false;
   navigating.value = false;
-  arNavigating.value = false;
   navigationEnded.value = false;
   searching.value = false;
   searchRef.value?.reset();
@@ -275,7 +271,6 @@ const handlePoiQuery = async (query = route.query) => {
 const showNavigationEnded = () => {
   routePlanningVisible.value = false;
   navigating.value = false;
-  arNavigating.value = false;
   navigationEnded.value = true;
   searching.value = false;
   searchRef.value?.bodyHide();
@@ -334,7 +329,6 @@ onDeactivated(() => {
   searchRef.value?.bodyHide();
   routePlanningVisible.value = false;
   navigating.value = false;
-  arNavigating.value = false;
   searching.value = false;
 });
 
@@ -380,16 +374,4 @@ onUnmounted(() => {
   text-align: center;
 }
 
-.map-page.ar-navigating .map-container {
-  position: absolute;
-  left: -16%;
-  bottom: 0;
-  width: 132%;
-  height: 31%;
-  overflow: hidden;
-  background: #f5f7fb;
-  -webkit-clip-path: ellipse(60% 100% at 50% 100%);
-  clip-path: ellipse(60% 100% at 50% 100%);
-  z-index: 10002;
-}
 </style>

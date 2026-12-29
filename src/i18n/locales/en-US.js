@@ -20,6 +20,7 @@ export default {
   },
 	//
 	home: {
+		empty: "No matching places",
 		hospitalSearch: "Search clinics, departments, facilities",
 		arrival: "Get here",
 		smartVisit: "Smart visit",
@@ -30,7 +31,7 @@ export default {
 		loadError: "Failed to load",
 		more: "Load more",
 		title: "Home",
-		searchPlaceholder: "Search shops / parking spaces / public facilities",
+		searchPlaceholder: "Find departments, clinics and facilities",
 		functions: "Common Functions",
 		facilities: "Service Facilities",
 		mapNavigation: "Map Navigation",

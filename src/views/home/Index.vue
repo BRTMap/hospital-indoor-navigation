@@ -62,6 +62,7 @@
           </button>
         </li>
       </ul>
+      <p v-else class="state">{{ t('home.empty') }}</p>
     </section>
     <section
       class="department-panel"
@@ -141,6 +142,7 @@
                 {{ t('home.more') }}
               </button>
             </template>
+            <p v-else class="state">{{ t('home.empty') }}</p>
           </div>
         </div>
       </template>

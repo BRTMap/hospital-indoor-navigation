@@ -20,6 +20,7 @@ export default {
   },
 	//
 	home: {
+		empty: "暂无相关地点",
 		hospitalSearch: "搜索门诊、科室、设施",
 		arrival: "来院导航",
 		smartVisit: "智能就诊",
@@ -30,7 +31,7 @@ export default {
 		loadError: "加载失败",
 		more: "加载更多",
 		title: "Home",
-		searchPlaceholder: "查找店铺 / 车位号 / 公共设施",
+		searchPlaceholder: "查找科室、诊室或院内设施",
 		functions: "常用功能",
 		facilities: "服务设施",
 		mapNavigation: "地图导航",
