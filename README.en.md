@@ -1,42 +1,41 @@
-# Hospital indoor navigation and department wayfinding.智石科技(BRT)
+# Hospital wayfinding and department search with BRTMap
 
-[简体中文](README.md) · English　/　Main repository · [Indoor maps and navigation](https://github.com/BRTMap/indoor-map-examples)　·　[Official website](https://brtbeacon.cn/)
+[简体中文](README.md) · [All demos](https://github.com/BRTMap/indoor-map-examples/blob/main/README.en.md#demos) · [Integration](#setup) · [Contact](mailto:cloud@brtbeacon.com?subject=BRTMap%20Hospital)
 
-**Which floor is my clinic on, and how do I get there?** This Vue 3 mobile hospital directory lets patients browse departments by category and floor, open a clinic on the indoor map and plan a walk from the lobby.
+Patients can find a clinic in the department directory or on the map. With hospital positioning enabled, a route can start at the patient’s current location and floor.
 
-[智石科技 (BRT)](https://brtbeacon.cn/next/about) develops indoor mapping, positioning and navigation tools. Explore [BRT hospital wayfinding](https://brtbeacon.cn/next/solution/sanitariumCases).
+**[Try Hospital wayfinding](https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html)** · [Hospital solutions](https://brtbeacon.cn/next/solution/sanitariumCases)
 
-## How does indoor positioning help patients reach a clinic?
+## Try a route
 
-Patients can start from their current position when the hospital provides indoor positioning, or choose a mapped landmark such as a reception desk. Changing categories in the [department directory](src/views/home/useHospitalDepartments.js) clears the previous floor filter so clinics on other floors appear too.
+Open the department directory and choose F1, or search for 儿科中心 (pediatrics). Set it as the destination and pick a starting point. The home screen also links to pharmacies, triage desks and lifts.
 
-## Live demo
+For appointment integration, match department IDs to a map `POI_ID` or `REGION_ID`. Include the clinic area and floor to distinguish duplicate names. Live positioning requires an on-site service.
 
 <p align="center">
-  <strong>Mobile web app</strong><br>
-  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/readme/qr/hospital-indoor-navigation-brtmap.png" width="212" alt="Scan to open Hospital wayfinding"></a><br>
-  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html">https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html</a>
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://raw.githubusercontent.com/BRTMap/indoor-map-examples/main/docs/demos/hospital-directory.jpg" alt="Hospital wayfinding" width="205"></a>
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/readme/qr/hospital-indoor-navigation-brtmap.png" alt="Hospital wayfinding demo QR" width="156"></a>
 </p>
 
-## Source guide
+Open the mobile example by clicking the preview or scanning the QR code.
 
-| Source | What to look for |
-| --- | --- |
-| [src/views/home/useHospitalDepartments.js](src/views/home/useHospitalDepartments.js) | Inspect the `home2` filters, pagination, retries and floor reset. |
-| [src/views/home/Index.vue](src/views/home/Index.vue) | Trace department labels and the handoff of `POI_ID` or `REGION_ID` to the map. |
-| [src/views/map/Index.vue](src/views/map/Index.vue) | Inspect how the map handles a destination from the directory. |
-| [src/components/map-route-planning/Index.vue](src/components/map-route-planning/Index.vue) | Continue to endpoint selection and the route panel. |
+<a name="setup"></a>
 
-## Integration requirements
+## Use your own venue
 
-To use your own venue, sign in to the [BRT Open Platform](https://open.brtmap.com). Under **建筑与地图 → 建筑管理** (Building Management), find the venue’s `buildingID` and its matching `token`.
+Verify your building ID and map token in the [BRT Open Platform](https://open.brtmap.com) under 建筑与地图 → 建筑管理.
 
-| Developer guide | Integration |
-| --- | --- |
-| [BRTMap · Indoor maps](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html) | Load the map SDK script and stylesheet, give the map container a width and height, then initialize `brtmap.Map`. |
-| [BRTLoc · Indoor positioning](https://help.brtmap.com/docs/js/brtloc/BRTLOC.html) | For live mobile positioning, create `brtloc.Location` and listen for `location` and `compass` events to update position and heading. The guide covers H5 integration with WeChat Mini Programs, Alipay Mini Programs and native apps. |
+Place the authorized files below in `public/local-data/` in each app. Git excludes these files. Installing dependencies and entering a building ID and token alone will not create them.
 
-Link each department to its clinic or entrance on the map. Directions between buildings also require mapped connections such as walkways and entrances.
+- `project.json` supplies the project, building, app configuration and product API origin (`productApiOrigin`).
+- `places.json` lists POIs, floors and categories for the same building.
+- `responses.json` supplies local API responses. The product API and map SDK still require network access.
+
+Browser clients can read frontend configuration and static files. Only use data approved for client access. Keep server secrets out of these files.
+
+[Map API](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html) · [Positioning](https://help.brtmap.com/docs/js/brtloc/BRTLOC.html) · [SDK playground](https://help.brtmap.com/online-example-threejs/index.html) · [BrightBeacon](https://brtbeacon.cn/)
+
+If you need a project configuration, try the live demo or [request evaluation access](mailto:cloud@brtbeacon.com?subject=BRTMap%20Hospital%20Demo%20Access).
 
 ## Run locally
 
@@ -49,20 +48,49 @@ npm run dev
 
 Run `npm run build` in the app directory to generate `dist/` and `npm run preview` to preview the build.
 
-## Related examples
+## Source guide
 
-| Example | What you can learn |
+| Source | What to look for |
 | --- | --- |
-| [Exhibition wayfinding](https://github.com/BRTMap/exhibition-indoor-map) | Compare mobile booth search with the kiosk hall directory |
-| [Shopping mall navigation and store directory](https://github.com/BRTMap/mall-indoor-map) | Compare the department and store directories to see how floor filters lead shoppers to a store |
+| [src/views/home/useHospitalDepartments.js](src/views/home/useHospitalDepartments.js) | Inspect the `home2` filters, pagination, retries and floor reset. |
+| [src/views/home/Index.vue](src/views/home/Index.vue) | Trace department labels and the handoff of `POI_ID` or `REGION_ID` to the map. |
+| [src/views/map/Index.vue](src/views/map/Index.vue) | Inspect how the map handles a destination from the directory. |
+| [src/components/map-route-planning/Index.vue](src/components/map-route-planning/Index.vue) | Continue to endpoint selection and the route panel. |
+
+## Before integration
+
+**How do I link an appointment to the right clinic?**
+
+Map internal department codes to POIs. If several clinics share a department, use the campus, floor and room number to disambiguate. Use fictitious appointments for testing.
+
+**Can I try directions off site?**
+
+Yes. Set a mapped place as the start, choose a destination on another floor and run simulated navigation. Routes between floors need connected stairs or lifts in the routing network.
+
+**Can I integrate an existing app?**
+
+Start with the mobile web demo and match your department, booth, store or space IDs to map POIs. See the [positioning guide](https://help.brtmap.com/docs/js/brtloc/BRTLOC.html) for WeChat Mini Programs, Alipay Mini Programs and native apps.
+
+[See all industry demos](https://github.com/BRTMap/indoor-map-examples/blob/main/README.en.md#demos)
 
 ## Contact
 
-For indoor mapping, multi-floor routing or on-site positioning, email [cloud@brtbeacon.com](mailto:cloud@brtbeacon.com?subject=BRTMap%20-%20Indoor%20Mapping%20Inquiry) or scan the QR code below to add us on WeChat. In your friend request, include **BRTMap + project type**, for example, “BRTMap exhibition guide”.
+[cloud@brtbeacon.com](mailto:cloud@brtbeacon.com?subject=BRTMap%20Hospital) · Include the venue type, number of buildings and floors, target devices and whether you need live positioning.
 
-<img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="Scan to add us on WeChat" width="240" />
+<img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="Contact us on WeChat" width="156">
 
-## Partners
+## Usage and licensing
+
+The original sample application code in this repository is licensed under the [Apache License 2.0](LICENSE). You may use, modify and distribute it, including in commercial projects, subject to the license. When redistributing the code, include a copy of the license, mark modified files and retain applicable notices as required by Section 4. See [NOTICE](NOTICE) for attribution.
+
+This license covers only the original sample code. Check the terms for other resources separately.
+
+- The BRTMap mapping, positioning and navigation SDKs, building maps, point of interest (POI) data and online services have separate terms. Use your own authorized API keys and access tokens for deployment.
+- BRTMap and other brand names, trademarks and logos belong to their respective owners. Follow the applicable trademark rules when using them.
+- Assets such as images, videos and fonts, as well as third-party dependencies, are subject to their own licenses.
+
+<details>
+<summary>BrightBeacon partners</summary>
 
 <table>
   <tr>
@@ -173,12 +201,4 @@ For indoor mapping, multi-floor routing or on-site positioning, email [cloud@brt
 
 [Partners on the BRT website](https://brtbeacon.cn/next/about#partners)
 
-## Usage and licensing
-
-The original sample application code in this repository is licensed under the [Apache License 2.0](LICENSE). You may use, modify and distribute it, including in commercial projects, subject to the license. When redistributing the code, include a copy of the license, mark modified files and retain applicable notices as required by Section 4. See [NOTICE](NOTICE) for attribution.
-
-This license covers only the original sample code. Check the terms for other resources separately.
-
-- The BRTMap mapping, positioning and navigation SDKs, building maps, point of interest (POI) data and online services have separate terms. Use your own authorized API keys and access tokens for deployment.
-- BRTMap and other brand names, trademarks and logos belong to their respective owners. Follow the applicable trademark rules when using them.
-- Assets such as images, videos and fonts, as well as third-party dependencies, are subject to their own licenses.
+</details>
