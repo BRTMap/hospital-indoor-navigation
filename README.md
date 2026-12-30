@@ -1,6 +1,6 @@
 # 医院导诊与科室导航 · BRTMap
 
-[English](README.en.md) · [全部在线体验](https://github.com/BRTMap/indoor-map-examples#demos) · [接入说明](#setup) · [项目咨询](mailto:cloud@brtbeacon.com?subject=BRTMap%20Hospital)
+[English](README.en.md) · [全部在线体验](https://github.com/BRTMap/indoor-map-examples#demos) · [接入说明](#setup) · [项目咨询](#项目咨询)
 
 患者可以从科室目录或地图搜索进入诊区。接入院内定位后，也可从患者当前所在楼层和位置开始规划路线。
 
@@ -35,7 +35,7 @@
 
 [地图 API](https://help.brtmap.com/docs/js/brtmap/BRTMAP.html) · [室内定位](https://help.brtmap.com/docs/js/brtloc/BRTLOC.html) · [SDK 交互示例](https://help.brtmap.com/online-example-threejs/index.html) · [智石科技官网](https://brtbeacon.cn/)
 
-还没有项目配置？可以先在线体验，或[申请试用配置](mailto:cloud@brtbeacon.com?subject=BRTMap%20Hospital%20Demo%20Access)。
+还没有项目配置？可以先在线体验，或[申请试用配置](#项目咨询)。
 
 ## 本地运行
 
@@ -75,7 +75,13 @@ npm run dev
 
 ## 项目咨询
 
-[cloud@brtbeacon.com](mailto:cloud@brtbeacon.com?subject=BRTMap%20Hospital) · 请说明场馆类型、楼栋和楼层数量、目标终端以及是否需要实时定位。
+可以[打开邮件应用](mailto:cloud@brtbeacon.com)，也可以复制下方地址到网页邮箱，或用微信扫描二维码联系我们。
+
+```text
+cloud@brtbeacon.com
+```
+
+请说明场馆类型、楼栋和楼层数量、目标终端以及是否需要实时定位。
 
 <img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="添加智石科技微信" width="156">
 
