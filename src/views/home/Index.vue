@@ -46,6 +46,7 @@
       <ul
         v-else-if="services.length"
         class="service-grid"
+        :class="{ 'service-grid--en': english }"
       >
         <li
           v-for="item in services"
@@ -212,6 +213,11 @@ onMounted(loadServices);
   button { width: 100%; height: 90px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: transparent; gap: 14px; color: #222; font-size: 14px; }
   img { height: 28px; width: 28px; object-fit: contain; }
   span { max-width: 100%; white-space: nowrap; }
+
+  &--en {
+    button { min-height: 90px; height: auto; justify-content: flex-start; padding: 12px 2px 4px; gap: 8px; }
+    span { white-space: normal; overflow-wrap: anywhere; font-size: 13px; line-height: 16px; text-align: center; }
+  }
 }
 .department-panel { display: flex; flex-direction: column; flex: 1; min-height: 0; background: #f7f7f7; border-radius: 5px; overflow: hidden; margin-top: 12px; }
 .department-tabs {

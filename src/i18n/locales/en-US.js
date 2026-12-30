@@ -31,7 +31,7 @@ export default {
 		loadError: "Failed to load",
 		more: "Load more",
 		title: "Home",
-		searchPlaceholder: "Find departments, clinics and facilities",
+		searchPlaceholder: "Clinics, departments, facilities",
 		functions: "Common Functions",
 		facilities: "Service Facilities",
 		mapNavigation: "Map Navigation",
