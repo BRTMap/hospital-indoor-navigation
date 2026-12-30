@@ -14,8 +14,8 @@ Patients can start from their current position when the hospital provides indoor
 
 <p align="center">
   <strong>Mobile web app</strong><br>
-  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/hospital-indoor-navigation/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/readme/qr/hospital-indoor-navigation.png" width="212" alt="Scan to open Hospital wayfinding"></a><br>
-  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/hospital-indoor-navigation/index.html">https://brtmap.com/workspace/users/jianhaoyu-ai/hospital-indoor-navigation/index.html</a>
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/readme/qr/hospital-indoor-navigation-brtmap.png" width="212" alt="Scan to open Hospital wayfinding"></a><br>
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html">https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html</a>
 </p>
 
 ## Source guide

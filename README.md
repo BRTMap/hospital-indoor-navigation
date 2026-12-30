@@ -14,8 +14,8 @@
 
 <p align="center">
   <strong>移动端应用</strong><br>
-  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/hospital-indoor-navigation/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/readme/qr/hospital-indoor-navigation.png" width="212" alt="医院科室导航体验二维码"></a><br>
-  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/hospital-indoor-navigation/index.html">https://brtmap.com/workspace/users/jianhaoyu-ai/hospital-indoor-navigation/index.html</a>
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/readme/qr/hospital-indoor-navigation-brtmap.png" width="212" alt="医院科室导航体验二维码"></a><br>
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html">https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html</a>
 </p>
 
 ## 源码入口
