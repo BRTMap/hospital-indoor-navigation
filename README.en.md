@@ -13,7 +13,7 @@ Open the department directory and choose F1, or search for 儿科中心 (pediatr
 For appointment integration, match department IDs to a map `POI_ID` or `REGION_ID`. Include the clinic area and floor to distinguish duplicate names. Live positioning requires an on-site service.
 
 <p align="center">
-  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://raw.githubusercontent.com/BRTMap/indoor-map-examples/main/docs/demos/hospital-directory.jpg" alt="Hospital wayfinding" width="205"></a>
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/assets/hospital-indoor-navigation/docs/demos/hospital-directory.jpg" alt="Hospital wayfinding" width="205"></a>
   <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/readme/qr/hospital-indoor-navigation-brtmap.png" alt="Hospital wayfinding demo QR" width="156"></a>
 </p>
 
@@ -69,7 +69,7 @@ Start with the mobile web demo and match your department, booth, store or space 
 
 For indoor mapping, multi-floor routing or on-site positioning, email [cloud@brtbeacon.com](mailto:cloud@brtbeacon.com) or scan the QR code below to add us on WeChat. In your friend request, include **BRTMap + project type**, for example, “BRTMap exhibition guide”.
 
-<img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="Scan to add us on WeChat" width="240" />
+<img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/assets/hospital-indoor-navigation/docs/readme/wechat.png" alt="Scan to add us on WeChat" width="240" />
 
 ## Usage and licensing
 

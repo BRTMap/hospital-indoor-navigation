@@ -13,7 +13,7 @@
 对接预约单时，先匹配业务科室和地图上的 `POI_ID` 或 `REGION_ID`。同名科室应同时显示楼层和诊区。实地定位需接入院内服务。
 
 <p align="center">
-  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://raw.githubusercontent.com/BRTMap/indoor-map-examples/main/docs/demos/hospital-directory.jpg" alt="医院导诊" width="205"></a>
+  <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/assets/hospital-indoor-navigation/docs/demos/hospital-directory.jpg" alt="医院导诊" width="205"></a>
   <a href="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/index.html"><img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/hospital-indoor-navigation/readme/qr/hospital-indoor-navigation-brtmap.png" alt="医院导诊体验二维码" width="156"></a>
 </p>
 
@@ -71,7 +71,7 @@ npm run dev
 
 如需室内地图制作、跨楼层路网配置或现场定位接入，请邮件联系 [cloud@brtbeacon.com](mailto:cloud@brtbeacon.com)，或用微信扫描下方二维码添加好友。添加时请备注 **BRTMap + 项目类型**，例如「BRTMap 展馆导览」。
 
-<img src="https://raw.githubusercontent.com/BRTMap/.github/main/profile/codex-clipboard-8cf5e88d-306d-4590-93f9-7828b750b506.png" alt="微信添加好友二维码" width="240" />
+<img src="https://brtmap.com/workspace/users/jianhaoyu-ai/BRTMap/assets/hospital-indoor-navigation/docs/readme/wechat.png" alt="微信添加好友二维码" width="240" />
 
 ## 使用与授权
 
